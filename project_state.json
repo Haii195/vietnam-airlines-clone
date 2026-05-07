@@ -1,0 +1,40 @@
+{
+  "du_an": {
+    "ten": "VietSky Airlines Website",
+    "mo_ta": "Website hang khong phong cach Vietnam Airlines voi dat ve va quan ly don hang",
+    "tao_luc": "2026-05-06T12:00:00+07:00",
+    "cap_nhat": "2026-05-06T12:36:00+07:00",
+    "github_repo": "chua_khoi_tao",
+    "thu_muc": "d:/Website"
+  },
+  "cong_nghe": {
+    "frontend": "HTML5 + Vanilla CSS + Vanilla JS",
+    "luu_tru": "localStorage",
+    "icon": "Font Awesome 6",
+    "font": "Google Fonts (Inter + Playfair Display)"
+  },
+  "ky_su": [
+    {"ma_ky_su": "ky_su_a", "ten": "AI Agent", "mo_dun": ["toan_bo"]}
+  ],
+  "tien_do": {
+    "tong_tasks": 7,
+    "hoan_thanh": 7,
+    "phan_tram": 100
+  },
+  "cac_trang": [
+    "index.html", "booking.html", "orders.html",
+    "about.html", "services.html", "contact.html"
+  ],
+  "tinh_nang": [
+    "Trang chu voi hero + search widget",
+    "Trang dat ve 4 buoc (tim chuyen, chon ghe, thong tin, xac nhan)",
+    "Ban do ghe may bay tuong tac",
+    "Quan ly don hang (CRUD, filter, search)",
+    "Chi tiet ve dang ticket design",
+    "Huy ve",
+    "Toast notifications",
+    "Scroll animations",
+    "Responsive design",
+    "localStorage de luu don hang"
+  ]
+}

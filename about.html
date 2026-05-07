@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giới Thiệu – Vietnam Airlines | Hãng Hàng Không Quốc Gia Việt Nam</title>
+<meta name="description" content="Tìm hiểu về VietSky Airlines – hãng hàng không hàng đầu Việt Nam với hơn 30 năm kinh nghiệm.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+.about-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+.about-img  { border-radius:var(--radius-xl); overflow:hidden; box-shadow:var(--shadow-xl); }
+.about-img img { width:100%; height:400px; object-fit:cover; }
+.timeline { position:relative; padding-left:32px; }
+.timeline::before { content:''; position:absolute; left:0; top:0; bottom:0; width:2px; background:var(--gradient-primary); }
+.timeline-item { position:relative; margin-bottom:32px; }
+.timeline-item::before { content:''; position:absolute; left:-38px; top:4px; width:14px; height:14px; border-radius:50%; background:var(--clr-primary); border:3px solid white; box-shadow:0 0 0 2px var(--clr-primary); }
+.timeline-year { font-size:0.8rem; font-weight:700; color:var(--clr-primary); letter-spacing:0.06em; margin-bottom:4px; }
+.timeline-title { font-size:1rem; font-weight:700; margin-bottom:4px; }
+.timeline-desc { font-size:0.88rem; color:var(--clr-text-2); line-height:1.6; }
+.award-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.award-card { background:white; border-radius:var(--radius-lg); padding:24px 16px; text-align:center; box-shadow:var(--shadow-md); border:1px solid var(--clr-border); transition:var(--transition); }
+.award-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-xl); }
+.award-icon { font-size:2.5rem; margin-bottom:12px; }
+.award-card h4 { font-size:0.9rem; font-weight:700; margin-bottom:4px; }
+.award-card p  { font-size:0.78rem; color:var(--clr-text-3); }
+.fleet-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.fleet-card { background:white; border-radius:var(--radius-xl); overflow:hidden; box-shadow:var(--shadow-md); border:1px solid var(--clr-border); padding:28px; }
+.fleet-icon { font-size:3rem; margin-bottom:12px; }
+.fleet-card h3 { font-size:1.1rem; font-weight:700; margin-bottom:8px; }
+.fleet-stat { display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid var(--clr-border); font-size:0.85rem; }
+.fleet-stat:last-child { border-bottom:none; }
+.fleet-stat .k { color:var(--clr-text-3); }
+.fleet-stat .v { font-weight:600; color:var(--clr-text); }
+@media(max-width:1024px){.award-grid{grid-template-columns:repeat(2,1fr)}.fleet-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){.about-grid{grid-template-columns:1fr}.award-grid{grid-template-columns:1fr 1fr}.fleet-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header id="main-header" class="solid">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon"></div>
+      <div class="logo-text">
+        <span class="logo-name">Vietnam Airlines</span>
+        <span class="logo-tagline">Hãng Hàng Không Quốc Gia Việt Nam</span>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html"    class="nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+      <a href="booking.html"  class="nav-link"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+      <a href="services.html" class="nav-link"><i class="fa-solid fa-star"></i> Dịch Vụ</a>
+      <a href="about.html"    class="nav-link active"><i class="fa-solid fa-building"></i> Giới Thiệu</a>
+      <a href="contact.html"  class="nav-link"><i class="fa-solid fa-envelope"></i> Liên Hệ</a>
+    </nav>
+    <div class="header-actions">
+      <a href="orders.html" class="btn btn-ghost btn-sm"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+      <a href="booking.html" class="btn btn-primary btn-sm"><i class="fa-solid fa-ticket"></i> Đặt Vé</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div id="mobile-menu" class="mobile-menu">
+  <a href="index.html"    class="nav-link mobile-nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+  <a href="booking.html"  class="nav-link mobile-nav-link"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+  <a href="about.html"    class="nav-link mobile-nav-link active"><i class="fa-solid fa-building"></i> Giới Thiệu</a>
+  <a href="orders.html"   class="nav-link mobile-nav-link"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+</div>
+
+<div class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="index.html">Trang Chủ</a>
+      <span><i class="fa-solid fa-chevron-right" style="font-size:0.7rem"></i></span>
+      <span class="current">Giới Thiệu</span>
+    </nav>
+    <h1><i class="fa-solid fa-building"></i> Về VietSky Airlines</h1>
+    <p>30 năm kết nối Việt Nam với thế giới – Niềm tự hào của hàng không Việt</p>
+  </div>
+</div>
+
+<!-- Mission -->
+<section class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img" data-anim="fade-left">
+        <img src="assets/images/airplane_promo.png" alt="VietSky Aircraft">
+      </div>
+      <div data-anim="fade-right">
+        <span class="label-tag"><i class="fa-solid fa-star"></i> Sứ Mệnh</span>
+        <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.3rem);font-weight:700;margin:16px 0 20px">Kết Nối Việt Nam,<br>Tôn Vinh Bản Sắc</h2>
+        <p style="color:var(--clr-text-2);line-height:1.8;margin-bottom:16px">VietSky Airlines được thành lập năm 1993 với sứ mệnh trở thành cầu nối hàng không tin cậy giữa Việt Nam và thế giới. Chúng tôi tự hào là hãng hàng không quốc gia đầu tiên đạt chứng nhận 5 sao từ tổ chức Skytrax.</p>
+        <p style="color:var(--clr-text-2);line-height:1.8;margin-bottom:28px">Với đội tàu bay hiện đại gồm hơn 120 máy bay, chúng tôi khai thác hơn 50 đường bay đến các điểm đến trong nước và quốc tế, phục vụ hơn 5 triệu hành khách mỗi năm.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+          <div style="text-align:center;padding:20px;background:rgba(200,18,42,0.05);border-radius:var(--radius-lg)">
+            <div style="font-size:2rem;font-weight:800;color:var(--clr-primary)">120+</div>
+            <div style="font-size:0.82rem;color:var(--clr-text-3)">Máy bay</div>
+          </div>
+          <div style="text-align:center;padding:20px;background:rgba(200,18,42,0.05);border-radius:var(--radius-lg)">
+            <div style="font-size:2rem;font-weight:800;color:var(--clr-primary)">50+</div>
+            <div style="font-size:0.82rem;color:var(--clr-text-3)">Đường bay</div>
+          </div>
+          <div style="text-align:center;padding:20px;background:rgba(200,18,42,0.05);border-radius:var(--radius-lg)">
+            <div style="font-size:2rem;font-weight:800;color:var(--clr-primary)">5M+</div>
+            <div style="font-size:0.82rem;color:var(--clr-text-3)">Hành khách/năm</div>
+          </div>
+          <div style="text-align:center;padding:20px;background:rgba(200,18,42,0.05);border-radius:var(--radius-lg)">
+            <div style="font-size:2rem;font-weight:800;color:var(--clr-primary)">30+</div>
+            <div style="font-size:0.82rem;color:var(--clr-text-3)">Năm kinh nghiệm</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Timeline -->
+<section class="section section-gray">
+  <div class="container">
+    <div class="section-header text-center" data-anim>
+      <span class="label-tag"><i class="fa-solid fa-timeline"></i> Lịch Sử</span>
+      <h2>Hành Trình 30 Năm Phát Triển</h2>
+    </div>
+    <div style="max-width:640px;margin:0 auto" data-anim>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">1993</div>
+          <div class="timeline-title">Thành Lập</div>
+          <div class="timeline-desc">VietSky Airlines chính thức thành lập với 5 máy bay và 3 đường bay nội địa đầu tiên.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2000</div>
+          <div class="timeline-title">Mở Rộng Quốc Tế</div>
+          <div class="timeline-desc">Khai trương đường bay quốc tế đầu tiên đến Bangkok, Singapore và Hong Kong.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2010</div>
+          <div class="timeline-title">Đội Bay Hiện Đại</div>
+          <div class="timeline-desc">Tiếp nhận những chiếc Boeing 787 Dreamliner đầu tiên, nâng cấp toàn diện trải nghiệm hành khách.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2018</div>
+          <div class="timeline-title">Chứng Nhận 5 Sao</div>
+          <div class="timeline-desc">Đạt chứng nhận 5 sao từ Skytrax – một trong số ít hãng hàng không Đông Nam Á đạt danh hiệu này.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2024</div>
+          <div class="timeline-title">Kỷ Nguyên Xanh</div>
+          <div class="timeline-desc">Ra mắt chương trình Net Zero Carbon, cam kết trung hòa carbon vào năm 2050.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Awards -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center" data-anim>
+      <span class="label-tag"><i class="fa-solid fa-trophy"></i> Giải Thưởng</span>
+      <h2>Được Công Nhận Bởi Thế Giới</h2>
+    </div>
+    <div class="award-grid">
+      <div class="award-card" data-anim data-anim-delay="1">
+        <div class="award-icon">🏆</div>
+        <h4>Best Airline Vietnam</h4>
+        <p>Skytrax World Airline Awards 2024</p>
+      </div>
+      <div class="award-card" data-anim data-anim-delay="2">
+        <div class="award-icon">⭐</div>
+        <h4>5 Star Airline</h4>
+        <p>Skytrax Rating 2023-2024</p>
+      </div>
+      <div class="award-card" data-anim data-anim-delay="3">
+        <div class="award-icon">🌿</div>
+        <h4>Green Aviation Award</h4>
+        <p>IATA Sustainability Award 2024</p>
+      </div>
+      <div class="award-card" data-anim data-anim-delay="4">
+        <div class="award-icon">🎖️</div>
+        <h4>Best Cabin Crew</h4>
+        <p>Southeast Asia Region 2023</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Fleet -->
+<section class="section section-gray">
+  <div class="container">
+    <div class="section-header text-center" data-anim>
+      <span class="label-tag"><i class="fa-solid fa-plane-up"></i> Đội Tàu Bay</span>
+      <h2>Hiện Đại & An Toàn</h2>
+    </div>
+    <div class="fleet-grid">
+      <div class="fleet-card" data-anim data-anim-delay="1">
+        <div class="fleet-icon">✈️</div>
+        <h3>Boeing 787 Dreamliner</h3>
+        <div class="fleet-stat"><span class="k">Số lượng</span><span class="v">42 chiếc</span></div>
+        <div class="fleet-stat"><span class="k">Sức chứa</span><span class="v">274 hành khách</span></div>
+        <div class="fleet-stat"><span class="k">Tầm bay</span><span class="v">13.000 km</span></div>
+        <div class="fleet-stat"><span class="k">Sử dụng</span><span class="v">Đường bay dài</span></div>
+      </div>
+      <div class="fleet-card" data-anim data-anim-delay="2">
+        <div class="fleet-icon">🛫</div>
+        <h3>Airbus A350-900</h3>
+        <div class="fleet-stat"><span class="k">Số lượng</span><span class="v">28 chiếc</span></div>
+        <div class="fleet-stat"><span class="k">Sức chứa</span><span class="v">305 hành khách</span></div>
+        <div class="fleet-stat"><span class="k">Tầm bay</span><span class="v">15.000 km</span></div>
+        <div class="fleet-stat"><span class="k">Sử dụng</span><span class="v">Đường bay quốc tế</span></div>
+      </div>
+      <div class="fleet-card" data-anim data-anim-delay="3">
+        <div class="fleet-icon">🛩️</div>
+        <h3>Airbus A321neo</h3>
+        <div class="fleet-stat"><span class="k">Số lượng</span><span class="v">52 chiếc</span></div>
+        <div class="fleet-stat"><span class="k">Sức chứa</span><span class="v">194 hành khách</span></div>
+        <div class="fleet-stat"><span class="k">Tầm bay</span><span class="v">7.400 km</span></div>
+        <div class="fleet-stat"><span class="k">Sử dụng</span><span class="v">Đường bay nội địa</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"></div>
+          <div class="logo-text"><span class="logo-name">Vietnam Airlines</span><span class="logo-tagline">Hãng Hàng Không Quốc Gia Việt Nam</span></div>
+        </a>
+        <p>Hãng hàng không hàng đầu Việt Nam, kết nối bạn với thế giới.</p>
+      </div>
+      <div class="footer-col"><h4>Điều Hướng</h4><ul>
+        <li><a href="index.html">Trang Chủ</a></li>
+        <li><a href="booking.html">Đặt Vé</a></li>
+        <li><a href="services.html">Dịch Vụ</a></li>
+        <li><a href="orders.html">Đơn Hàng</a></li>
+        <li><a href="contact.html">Liên Hệ</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Liên Hệ</h4><ul>
+        <li><a href="tel:19001100">Hotline: 1900 1100</a></li>
+        <li><a href="mailto:info@vietsky.vn">info@vietsky.vn</a></li>
+        <li><a href="#">200 Trần Hưng Đạo, Q1, HCM</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 VietSky Airlines.</p></div>
+  </div>
+</footer>
+
+<div id="toast-container"></div>
+<button id="scroll-top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="js/main.js"></script>
+<script src="js/brand.js"></script>
+</body>
+</html>

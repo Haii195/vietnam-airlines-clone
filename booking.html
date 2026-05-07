@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đặt Vé – Vietnam Airlines | Hãng Hàng Không Quốc Gia Việt Nam</title>
+<meta name="description" content="Đặt vé máy bay Vietnam Airlines trực tuyến nhanh chóng, an toàn.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/booking.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header" class="solid">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon"></div>
+      <div class="logo-text">
+        <span class="logo-name">Vietnam Airlines</span>
+        <span class="logo-tagline">Hãng Hàng Không Quốc Gia Việt Nam</span>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html"    class="nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+      <a href="booking.html"  class="nav-link active"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+      <a href="services.html" class="nav-link"><i class="fa-solid fa-star"></i> Dịch Vụ</a>
+      <a href="about.html"    class="nav-link"><i class="fa-solid fa-building"></i> Giới Thiệu</a>
+      <a href="contact.html"  class="nav-link"><i class="fa-solid fa-envelope"></i> Liên Hệ</a>
+    </nav>
+    <div class="header-actions">
+      <a href="orders.html" class="btn btn-ghost btn-sm"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div id="mobile-menu" class="mobile-menu">
+  <a href="index.html"   class="nav-link mobile-nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+  <a href="booking.html" class="nav-link mobile-nav-link"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+  <a href="orders.html"  class="nav-link mobile-nav-link"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="index.html">Trang Chủ</a>
+      <span><i class="fa-solid fa-chevron-right" style="font-size:0.7rem"></i></span>
+      <span class="current">Đặt Vé</span>
+    </nav>
+    <h1><i class="fa-solid fa-plane-departure"></i> Đặt Vé Máy Bay</h1>
+    <p>Tìm và đặt chuyến bay phù hợp với bạn trong vài bước đơn giản</p>
+  </div>
+</div>
+
+<!-- STEP INDICATOR -->
+<div style="background:white;border-bottom:1px solid var(--clr-border);padding:0 24px">
+  <div class="container">
+    <div class="booking-steps">
+      <div class="step-item active" id="step-indicator-1">
+        <div class="step-circle"><i class="fa-solid fa-magnifying-glass"></i></div>
+        <div class="step-label">Tìm Chuyến Bay</div>
+      </div>
+      <div class="step-connector" id="connector-1"></div>
+      <div class="step-item" id="step-indicator-2">
+        <div class="step-circle"><i class="fa-solid fa-chair"></i></div>
+        <div class="step-label">Chọn Ghế</div>
+      </div>
+      <div class="step-connector" id="connector-2"></div>
+      <div class="step-item" id="step-indicator-3">
+        <div class="step-circle"><i class="fa-solid fa-user"></i></div>
+        <div class="step-label">Thông Tin</div>
+      </div>
+      <div class="step-connector" id="connector-3"></div>
+      <div class="step-item" id="step-indicator-4">
+        <div class="step-circle"><i class="fa-solid fa-check"></i></div>
+        <div class="step-label">Xác Nhận</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="background:var(--clr-bg);min-height:60vh;padding:28px 0">
+<div class="container">
+  <div class="booking-layout">
+    <!-- MAIN -->
+    <div class="booking-main">
+
+      <!-- STEP 1: SEARCH -->
+      <div class="booking-step-panel" id="panel-step-1">
+        <div class="booking-card">
+          <div class="booking-card-header">
+            <h3><i class="fa-solid fa-magnifying-glass"></i> Tìm Chuyến Bay</h3>
+          </div>
+          <div class="booking-card-body">
+            <div class="trip-type-toggle">
+              <button class="trip-btn active" data-type="oneway">Một Chiều</button>
+              <button class="trip-btn" data-type="roundtrip">Khứ Hồi</button>
+            </div>
+
+            <!-- Hạng vé -->
+            <div style="margin-bottom:20px">
+              <label class="form-label" style="margin-bottom:10px;display:block">Hạng Vé</label>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <button class="btn btn-outline btn-sm class-btn active" data-class="economy" onclick="selectClass('economy')">Phổ Thông</button>
+                <button class="btn btn-outline btn-sm class-btn" data-class="premium" onclick="selectClass('premium')">Phổ Thông Đặc Biệt</button>
+                <button class="btn btn-outline btn-sm class-btn" data-class="business" onclick="selectClass('business')">Thương Gia</button>
+              </div>
+            </div>
+
+            <!-- Route -->
+            <div class="route-grid">
+              <div class="form-group">
+                <label class="form-label"><i class="fa-solid fa-plane-departure"></i> Điểm Đi</label>
+                <input type="text" class="form-input" id="bk-from" placeholder="Thành phố hoặc mã sân bay" value="Hồ Chí Minh" list="airports">
+              </div>
+              <div style="display:flex;align-items:flex-end;padding-bottom:2px">
+                <button class="route-swap" onclick="swapRoutes()" title="Đổi chiều bay"><i class="fa-solid fa-arrow-right-arrow-left"></i></button>
+              </div>
+              <div class="form-group">
+                <label class="form-label"><i class="fa-solid fa-plane-arrival"></i> Điểm Đến</label>
+                <input type="text" class="form-input" id="bk-to" placeholder="Thành phố hoặc mã sân bay" value="Hà Nội" list="airports">
+              </div>
+            </div>
+            <datalist id="airports">
+              <option value="Hồ Chí Minh (SGN)">
+              <option value="Hà Nội (HAN)">
+              <option value="Đà Nẵng (DAD)">
+              <option value="Phú Quốc (PQC)">
+              <option value="Nha Trang (CXR)">
+              <option value="Hải Phòng (HPH)">
+            </datalist>
+
+            <!-- Dates & Pax -->
+            <div class="date-pax-grid" style="margin-top:16px">
+              <div class="form-group">
+                <label class="form-label"><i class="fa-solid fa-calendar"></i> Ngày Đi</label>
+                <input type="date" class="form-input" id="bk-depart">
+              </div>
+              <div class="form-group" id="bk-return-field" style="display:none">
+                <label class="form-label"><i class="fa-solid fa-calendar-check"></i> Ngày Về</label>
+                <input type="date" class="form-input" id="bk-return">
+              </div>
+              <div class="form-group">
+                <label class="form-label"><i class="fa-solid fa-user"></i> Người Lớn</label>
+                <div class="pax-input">
+                  <button class="pax-btn" onclick="changePax('adults',-1)">−</button>
+                  <span class="pax-count" id="pax-count-adults">1</span>
+                  <button class="pax-btn" onclick="changePax('adults',1)">+</button>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label"><i class="fa-solid fa-child"></i> Trẻ Em</label>
+                <div class="pax-input">
+                  <button class="pax-btn" onclick="changePax('children',-1)">−</button>
+                  <span class="pax-count" id="pax-count-children">0</span>
+                  <button class="pax-btn" onclick="changePax('children',1)">+</button>
+                </div>
+              </div>
+            </div>
+
+            <button id="btn-search-flights" class="btn btn-primary btn-lg" style="width:100%">
+              <i class="fa-solid fa-magnifying-glass"></i> Tìm Chuyến Bay
+            </button>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div class="flight-results" id="flight-results-section" style="display:none">
+          <div class="booking-card">
+            <div class="booking-card-header">
+              <h3><i class="fa-solid fa-list"></i> Danh Sách Chuyến Bay</h3>
+              <span id="flight-count-label" style="font-size:0.82rem;color:var(--clr-text-3)"></span>
+            </div>
+            <div class="booking-card-body">
+              <div class="flight-list" id="flight-list-outbound"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2: SEAT -->
+      <div class="booking-step-panel" id="panel-step-2" style="display:none">
+        <div class="booking-card">
+          <div class="booking-card-header">
+            <h3><i class="fa-solid fa-chair"></i> Chọn Ghế Ngồi</h3>
+          </div>
+          <div class="booking-card-body">
+            <div class="seat-legend">
+              <div class="legend-item"><div class="seat-dot available"></div> Còn trống</div>
+              <div class="legend-item"><div class="seat-dot selected"></div> Đã chọn</div>
+              <div class="legend-item"><div class="seat-dot occupied"></div> Đã đặt</div>
+              <div class="legend-item"><div class="seat-dot business"></div> Thương gia</div>
+            </div>
+            <div style="text-align:center;margin-bottom:12px;color:var(--clr-text-3);font-size:0.85rem">← Cửa sổ &nbsp;&nbsp; Lối đi &nbsp;&nbsp; Cửa sổ →</div>
+            <div class="seat-map-wrapper">
+              <div class="seat-map" id="seat-map"></div>
+            </div>
+            <div style="margin-top:20px;padding:14px 16px;background:var(--clr-bg);border-radius:var(--radius-md);font-size:0.88rem">
+              Ghế đã chọn: <strong id="selected-seat-display" style="color:var(--clr-primary)">Chưa chọn</strong>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:16px">
+          <button id="btn-back-step1" class="btn btn-outline"><i class="fa-solid fa-arrow-left"></i> Quay Lại</button>
+          <button id="btn-go-step3" class="btn btn-primary" style="flex:1">Tiếp Theo <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- STEP 3: PASSENGER -->
+      <div class="booking-step-panel" id="panel-step-3" style="display:none">
+        <div class="booking-card">
+          <div class="booking-card-header">
+            <h3><i class="fa-solid fa-users"></i> Thông Tin Hành Khách</h3>
+          </div>
+          <div class="booking-card-body">
+            <div class="passenger-tabs" id="pax-tabs"></div>
+            <div id="passenger-forms"></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:16px">
+          <button id="btn-back-step2" class="btn btn-outline"><i class="fa-solid fa-arrow-left"></i> Quay Lại</button>
+          <button id="btn-confirm-booking" class="btn btn-primary btn-lg" style="flex:1">
+            <i class="fa-solid fa-check-circle"></i> Xác Nhận Đặt Vé
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 4: CONFIRMATION -->
+      <div class="booking-step-panel" id="panel-step-4" style="display:none">
+        <div class="booking-card">
+          <div class="booking-card-body" id="booking-confirmation"></div>
+        </div>
+      </div>
+
+    </div><!-- /booking-main -->
+
+    <!-- SIDEBAR -->
+    <div class="booking-sidebar">
+      <div class="summary-card" id="booking-summary" style="display:none">
+        <div class="summary-header">
+          <h3><i class="fa-solid fa-receipt"></i> Tóm Tắt Đặt Chỗ</h3>
+          <p>Chi tiết chuyến bay của bạn</p>
+        </div>
+        <div class="summary-body">
+          <div class="summary-route" id="summary-route"></div>
+          <div class="summary-details" id="summary-details"></div>
+          <div class="summary-total">
+            <span class="label">Tổng Cộng</span>
+            <span class="amount" id="summary-total-amount">0 đ</span>
+          </div>
+          <p style="font-size:0.75rem;color:var(--clr-text-3);text-align:center">Đã bao gồm thuế & phí</p>
+        </div>
+      </div>
+
+      <!-- Hotline Card -->
+      <div class="booking-card" style="margin-top:16px">
+        <div class="booking-card-body">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">
+            <div style="width:40px;height:40px;border-radius:50%;background:rgba(200,18,42,0.1);display:flex;align-items:center;justify-content:center;color:var(--clr-primary)">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <div>
+              <div style="font-weight:700;font-size:0.9rem">Cần Hỗ Trợ?</div>
+              <div style="font-size:0.78rem;color:var(--clr-text-3)">Đội ngũ sẵn sàng 24/7</div>
+            </div>
+          </div>
+          <a href="tel:19001100" class="btn btn-outline" style="width:100%"><i class="fa-solid fa-phone"></i> 1900 1100</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer id="main-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p>© 2026 VietSky Airlines. Tất cả quyền được bảo lưu.</p>
+      <div style="display:flex;gap:16px">
+        <a href="index.html">Trang Chủ</a>
+        <a href="orders.html">Đơn Hàng</a>
+        <a href="contact.html">Liên Hệ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast-container"></div>
+<button id="scroll-top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="js/main.js"></script>
+<script src="js/brand.js"></script>
+<script src="js/booking.js"></script>
+<script>
+// Show results & sidebar after search
+const origSearch = window.searchFlights;
+document.getElementById('btn-search-flights').addEventListener('click', function() {
+  setTimeout(() => {
+    const list = document.getElementById('flight-list-outbound');
+    if (list && list.children.length > 0 && !list.querySelector('.empty-state')) {
+      document.getElementById('flight-results-section').style.display = '';
+      document.getElementById('booking-summary').style.display = '';
+      const count = list.querySelectorAll('.flight-item').length;
+      document.getElementById('flight-count-label').textContent = count + ' chuyến bay phù hợp';
+    }
+  }, 400);
+});
+
+function swapRoutes() {
+  const f = document.getElementById('bk-from');
+  const t = document.getElementById('bk-to');
+  [f.value, t.value] = [t.value, f.value];
+}
+</script>
+</body>
+</html>

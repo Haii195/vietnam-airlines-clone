@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dịch Vụ – Vietnam Airlines | Hãng Hàng Không Quốc Gia Việt Nam</title>
+<meta name="description" content="Khám phá các hạng vé và dịch vụ cao cấp của VietSky Airlines.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+.class-hero { background:var(--gradient-primary); border-radius:var(--radius-xl); padding:40px 48px; color:white; margin-bottom:24px; position:relative; overflow:hidden; }
+.class-hero::before { content:'✈'; position:absolute; right:32px; top:50%; transform:translateY(-50%); font-size:10rem; opacity:0.07; }
+.class-hero h2 { font-family:var(--font-display); font-size:2rem; font-weight:700; margin-bottom:8px; }
+.class-hero p  { opacity:0.85; font-size:1rem; }
+.class-features { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:20px; }
+.class-feature  { display:flex; align-items:center; gap:8px; font-size:0.88rem; }
+.class-feature i { color:var(--clr-gold-lt); width:16px; }
+.amenity-grid   { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.amenity-card   { background:white; border-radius:var(--radius-lg); padding:24px; text-align:center; box-shadow:var(--shadow-md); border:1px solid var(--clr-border); transition:var(--transition); }
+.amenity-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-xl); }
+.amenity-icon   { font-size:2rem; margin-bottom:12px; }
+.amenity-card h4 { font-size:0.9rem; font-weight:700; margin-bottom:6px; }
+.amenity-card p  { font-size:0.78rem; color:var(--clr-text-3); line-height:1.5; }
+.loyalty-card { background:var(--clr-dark); border-radius:var(--radius-xl); padding:40px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+.tier-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.tier-card { background:rgba(255,255,255,0.08); border-radius:var(--radius-lg); padding:20px; text-align:center; border:1px solid rgba(255,255,255,0.1); }
+.tier-icon { font-size:2rem; margin-bottom:8px; }
+.tier-card h4 { font-size:0.9rem; font-weight:700; color:white; margin-bottom:4px; }
+.tier-card p  { font-size:0.75rem; color:rgba(255,255,255,0.55); }
+@media(max-width:1024px){ .amenity-grid{grid-template-columns:repeat(2,1fr)} }
+@media(max-width:768px) { .class-features{grid-template-columns:1fr} .amenity-grid{grid-template-columns:1fr 1fr} .loyalty-card{grid-template-columns:1fr} .tier-grid{grid-template-columns:repeat(3,1fr)} }
+@media(max-width:480px) { .amenity-grid{grid-template-columns:1fr} .tier-grid{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<header id="main-header" class="solid">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon"></div>
+      <div class="logo-text"><span class="logo-name">Vietnam Airlines</span><span class="logo-tagline">Hãng Hàng Không Quốc Gia Việt Nam</span></div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html"    class="nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+      <a href="booking.html"  class="nav-link"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+      <a href="services.html" class="nav-link active"><i class="fa-solid fa-star"></i> Dịch Vụ</a>
+      <a href="about.html"    class="nav-link"><i class="fa-solid fa-building"></i> Giới Thiệu</a>
+      <a href="contact.html"  class="nav-link"><i class="fa-solid fa-envelope"></i> Liên Hệ</a>
+    </nav>
+    <div class="header-actions">
+      <a href="orders.html" class="btn btn-ghost btn-sm"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+      <a href="booking.html" class="btn btn-primary btn-sm"><i class="fa-solid fa-ticket"></i> Đặt Vé</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div id="mobile-menu" class="mobile-menu">
+  <a href="index.html"    class="nav-link mobile-nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+  <a href="booking.html"  class="nav-link mobile-nav-link"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+  <a href="services.html" class="nav-link mobile-nav-link active"><i class="fa-solid fa-star"></i> Dịch Vụ</a>
+  <a href="orders.html"   class="nav-link mobile-nav-link"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+</div>
+
+<div class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="index.html">Trang Chủ</a>
+      <span><i class="fa-solid fa-chevron-right" style="font-size:0.7rem"></i></span>
+      <span class="current">Dịch Vụ</span>
+    </nav>
+    <h1><i class="fa-solid fa-gem"></i> Dịch Vụ & Hạng Vé</h1>
+    <p>Trải nghiệm dịch vụ đẳng cấp 5 sao ở mọi hạng vé</p>
+  </div>
+</div>
+
+<!-- Cabin Classes -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center" data-anim>
+      <span class="label-tag"><i class="fa-solid fa-chair"></i> Hạng Vé</span>
+      <h2>Chọn Hạng Vé Phù Hợp</h2>
+      <p>Từ phổ thông đến thương gia, mỗi hạng vé đều mang lại trải nghiệm tuyệt vời.</p>
+    </div>
+
+    <!-- Economy -->
+    <div class="class-hero" data-anim style="background:linear-gradient(135deg,#1B3A6B,#0A1628)">
+      <div style="display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center">
+        <div>
+          <div class="label-tag" style="background:rgba(255,255,255,0.15);color:white;margin-bottom:12px">Phổ Thông</div>
+          <h2>Economy Class</h2>
+          <p>Thoải mái và tiết kiệm với đầy đủ tiện nghi cơ bản cho mọi chuyến bay.</p>
+          <div class="class-features">
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Ghế ngả 120°</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Hành lý 23kg</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Bữa ăn trên máy bay</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Giải trí trực tuyến</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> USB & WiFi có phí</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Dịch vụ tại ghế</div>
+          </div>
+        </div>
+        <div style="text-align:right">
+          <div style="font-size:0.8rem;color:rgba(255,255,255,0.6)">Từ</div>
+          <div style="font-size:2.5rem;font-weight:800;color:var(--clr-gold-lt)">500.000đ</div>
+          <div style="font-size:0.8rem;color:rgba(255,255,255,0.6);margin-bottom:16px">/ chiều / khách</div>
+          <a href="booking.html" class="btn btn-gold">Đặt Ngay</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Premium -->
+    <div class="class-hero" data-anim style="background:linear-gradient(135deg,#C8122A,#8B0000)">
+      <div style="position:absolute;top:12px;right:12px;background:var(--clr-gold);color:white;padding:4px 12px;border-radius:20px;font-size:0.75rem;font-weight:700">PHỔ BIẾN NHẤT</div>
+      <div style="display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center">
+        <div>
+          <div class="label-tag" style="background:rgba(255,255,255,0.15);color:white;margin-bottom:12px">Phổ Thông Đặc Biệt</div>
+          <h2>Premium Economy</h2>
+          <p>Nhiều đặc quyền hơn với không gian rộng rãi và ưu tiên đặc biệt.</p>
+          <div class="class-features">
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Ghế chân rộng +10cm</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Hành lý 30kg</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Ưu tiên lên tàu</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Ghế ngả 130°</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> WiFi miễn phí</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Đổi vé miễn phí 1 lần</div>
+          </div>
+        </div>
+        <div style="text-align:right">
+          <div style="font-size:0.8rem;color:rgba(255,255,255,0.6)">Từ</div>
+          <div style="font-size:2.5rem;font-weight:800;color:var(--clr-gold-lt)">900.000đ</div>
+          <div style="font-size:0.8rem;color:rgba(255,255,255,0.6);margin-bottom:16px">/ chiều / khách</div>
+          <a href="booking.html" class="btn btn-gold">Đặt Ngay</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Business -->
+    <div class="class-hero" data-anim style="background:linear-gradient(135deg,#C8972A,#8B6914)">
+      <div style="display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center">
+        <div>
+          <div class="label-tag" style="background:rgba(255,255,255,0.15);color:white;margin-bottom:12px">Thương Gia</div>
+          <h2>Business Class</h2>
+          <p>Đẳng cấp tối thượng với ghế ngả thành giường và ẩm thực cao cấp.</p>
+          <div class="class-features">
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Ghế ngả thành giường phẳng</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Hành lý 40kg</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Phòng chờ thương gia</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Ẩm thực cao cấp</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> WiFi tốc độ cao</div>
+            <div class="class-feature"><i class="fa-solid fa-check"></i> Hoàn vé linh hoạt</div>
+          </div>
+        </div>
+        <div style="text-align:right">
+          <div style="font-size:0.8rem;color:rgba(255,255,255,0.6)">Từ</div>
+          <div style="font-size:2.5rem;font-weight:800;color:white">3.000.000đ</div>
+          <div style="font-size:0.8rem;color:rgba(255,255,255,0.6);margin-bottom:16px">/ chiều / khách</div>
+          <a href="booking.html" class="btn btn-outline-white">Đặt Ngay</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Amenities -->
+<section class="section section-gray">
+  <div class="container">
+    <div class="section-header text-center" data-anim>
+      <span class="label-tag"><i class="fa-solid fa-concierge-bell"></i> Tiện Ích Trên Máy Bay</span>
+      <h2>Mọi Tiện Nghi Bạn Cần</h2>
+    </div>
+    <div class="amenity-grid">
+      <div class="amenity-card" data-anim data-anim-delay="1"><div class="amenity-icon">🍽️</div><h4>Ẩm Thực Phong Phú</h4><p>Thực đơn đa dạng với ẩm thực Việt Nam và quốc tế, phục vụ bởi đầu bếp 5 sao.</p></div>
+      <div class="amenity-card" data-anim data-anim-delay="2"><div class="amenity-icon">🎬</div><h4>Giải Trí Trực Tuyến</h4><p>Hơn 1.000 bộ phim, nhạc, game và podcast trên màn hình cá nhân HD.</p></div>
+      <div class="amenity-card" data-anim data-anim-delay="3"><div class="amenity-icon">📶</div><h4>WiFi Trên Không</h4><p>Kết nối internet tốc độ cao trong suốt chuyến bay.</p></div>
+      <div class="amenity-card" data-anim data-anim-delay="4"><div class="amenity-icon">🧸</div><h4>Dịch Vụ Trẻ Em</h4><p>Bữa ăn riêng, đồ chơi và tiếp viên chuyên biệt cho hành khách nhỏ tuổi.</p></div>
+      <div class="amenity-card" data-anim data-anim-delay="1"><div class="amenity-icon">♿</div><h4>Hỗ Trợ Đặc Biệt</h4><p>Dịch vụ hỗ trợ toàn diện cho hành khách khuyết tật và người cao tuổi.</p></div>
+      <div class="amenity-card" data-anim data-anim-delay="2"><div class="amenity-icon">🛍️</div><h4>Mua Sắm Trên Không</h4><p>Cửa hàng miễn thuế với hàng trăm sản phẩm thời trang, mỹ phẩm cao cấp.</p></div>
+      <div class="amenity-card" data-anim data-anim-delay="3"><div class="amenity-icon">💆</div><h4>Bộ Amenity Kit</h4><p>Bộ chăm sóc cá nhân cao cấp dành cho hành khách hạng Thương Gia.</p></div>
+      <div class="amenity-card" data-anim data-anim-delay="4"><div class="amenity-icon">🔌</div><h4>Sạc Điện</h4><p>Cổng USB và ổ điện tại mỗi ghế để giữ thiết bị luôn sẵn sàng.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Loyalty Program -->
+<section class="section section-dark">
+  <div class="container" data-anim>
+    <div class="loyalty-card">
+      <div>
+        <span class="label-tag" style="background:rgba(200,151,42,0.2);color:var(--clr-gold-lt)"><i class="fa-solid fa-crown"></i> Chương Trình Khách Hàng Thân Thiết</span>
+        <h2 style="font-family:var(--font-display);font-size:clamp(1.5rem,2.5vw,2rem);font-weight:700;color:white;margin:16px 0 12px">VietSky Miles</h2>
+        <p style="color:rgba(255,255,255,0.7);line-height:1.7;margin-bottom:24px">Tích lũy dặm bay mỗi chuyến đi và đổi thành vé miễn phí, nâng hạng hoặc quà tặng hấp dẫn từ đối tác.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="booking.html" class="btn btn-gold"><i class="fa-solid fa-crown"></i> Đăng Ký Ngay</a>
+          <a href="#" class="btn btn-outline-white">Tìm Hiểu Thêm</a>
+        </div>
+      </div>
+      <div class="tier-grid">
+        <div class="tier-card">
+          <div class="tier-icon">🥉</div>
+          <h4>Silver</h4>
+          <p>Từ 25.000 dặm/năm</p>
+        </div>
+        <div class="tier-card">
+          <div class="tier-icon">🥇</div>
+          <h4>Gold</h4>
+          <p>Từ 50.000 dặm/năm</p>
+        </div>
+        <div class="tier-card">
+          <div class="tier-icon">💎</div>
+          <h4>Platinum</h4>
+          <p>Từ 100.000 dặm/năm</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="main-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p>© 2026 VietSky Airlines. Tất cả quyền được bảo lưu.</p>
+      <div style="display:flex;gap:16px">
+        <a href="index.html">Trang Chủ</a>
+        <a href="booking.html">Đặt Vé</a>
+        <a href="contact.html">Liên Hệ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast-container"></div>
+<button id="scroll-top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="js/main.js"></script>
+<script src="js/brand.js"></script>
+</body>
+</html>

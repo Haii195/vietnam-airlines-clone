@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quản Lý Đơn Hàng – Vietnam Airlines</title>
+<meta name="description" content="Xem và quản lý tất cả đơn đặt vé của bạn tại VietSky Airlines.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/orders.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header id="main-header" class="solid">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon"></div>
+      <div class="logo-text">
+        <span class="logo-name">Vietnam Airlines</span>
+        <span class="logo-tagline">Hãng Hàng Không Quốc Gia Việt Nam</span>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html"    class="nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+      <a href="booking.html"  class="nav-link"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+      <a href="services.html" class="nav-link"><i class="fa-solid fa-star"></i> Dịch Vụ</a>
+      <a href="about.html"    class="nav-link"><i class="fa-solid fa-building"></i> Giới Thiệu</a>
+      <a href="orders.html"   class="nav-link active"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+    </nav>
+    <div class="header-actions">
+      <a href="booking.html" class="btn btn-primary btn-sm"><i class="fa-solid fa-plus"></i> Đặt Vé Mới</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div id="mobile-menu" class="mobile-menu">
+  <a href="index.html"   class="nav-link mobile-nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+  <a href="booking.html" class="nav-link mobile-nav-link"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+  <a href="orders.html"  class="nav-link mobile-nav-link active"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+</div>
+
+<div class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="index.html">Trang Chủ</a>
+      <span><i class="fa-solid fa-chevron-right" style="font-size:0.7rem"></i></span>
+      <span class="current">Quản Lý Đơn Hàng</span>
+    </nav>
+    <h1><i class="fa-solid fa-list-check"></i> Quản Lý Đơn Hàng</h1>
+    <p>Xem, theo dõi và quản lý tất cả đơn đặt vé của bạn</p>
+  </div>
+</div>
+
+<div style="background:var(--clr-bg);padding:32px 0 60px">
+<div class="container">
+
+  <!-- Stats -->
+  <div class="orders-stats" style="margin-bottom:24px">
+    <div class="stat-card">
+      <div class="stat-card-icon blue"><i class="fa-solid fa-ticket"></i></div>
+      <div class="stat-card-body">
+        <h4 id="stat-total">0</h4>
+        <p>Tổng Đơn Hàng</p>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-icon green"><i class="fa-solid fa-circle-check"></i></div>
+      <div class="stat-card-body">
+        <h4 id="stat-confirmed">0</h4>
+        <p>Đã Xác Nhận</p>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-icon yellow"><i class="fa-solid fa-clock"></i></div>
+      <div class="stat-card-body">
+        <h4 id="stat-pending">0</h4>
+        <p>Chờ Xác Nhận</p>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-icon red"><i class="fa-solid fa-ban"></i></div>
+      <div class="stat-card-body">
+        <h4 id="stat-cancelled">0</h4>
+        <p>Đã Hủy</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <div class="orders-controls">
+    <div class="orders-search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="orders-search-input" class="form-input" placeholder="Tìm theo mã đơn, điểm đến, hành khách...">
+    </div>
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">Tất Cả <span class="count">0</span></button>
+      <button class="filter-tab" data-filter="pending">Chờ Xác Nhận <span class="count">0</span></button>
+      <button class="filter-tab" data-filter="confirmed">Đã Xác Nhận <span class="count">0</span></button>
+      <button class="filter-tab" data-filter="completed">Hoàn Thành <span class="count">0</span></button>
+      <button class="filter-tab" data-filter="cancelled">Đã Hủy <span class="count">0</span></button>
+    </div>
+    <a href="booking.html" class="btn btn-primary btn-sm" style="flex-shrink:0">
+      <i class="fa-solid fa-plus"></i> Đặt Vé Mới
+    </a>
+  </div>
+
+  <!-- Orders List -->
+  <div class="orders-list" id="orders-list">
+    <div style="text-align:center;padding:40px">
+      <div class="spinner" style="margin:0 auto"></div>
+      <p style="margin-top:16px;color:var(--clr-text-3)">Đang tải đơn hàng...</p>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ORDER DETAIL MODAL -->
+<div class="modal-overlay" id="order-detail-modal">
+  <div class="modal modal-lg">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-ticket" style="color:var(--clr-primary)"></i> Chi Tiết Vé</h3>
+      <button class="modal-close" id="close-detail-modal"><i class="fa-solid fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="order-detail-content"></div>
+    <div class="modal-footer">
+      <button class="btn btn-outline" onclick="closeModal('order-detail-modal')">Đóng</button>
+      <button class="btn btn-primary" onclick="window.print()">
+        <i class="fa-solid fa-print"></i> In Vé
+      </button>
+    </div>
+  </div>
+</div>
+
+<footer id="main-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p>© 2026 VietSky Airlines. Tất cả quyền được bảo lưu.</p>
+      <div style="display:flex;gap:16px">
+        <a href="index.html">Trang Chủ</a>
+        <a href="booking.html">Đặt Vé</a>
+        <a href="contact.html">Liên Hệ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast-container"></div>
+<button id="scroll-top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="js/main.js"></script>
+<script src="js/brand.js"></script>
+<script src="js/orders.js"></script>
+</body>
+</html>

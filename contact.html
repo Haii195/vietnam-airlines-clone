@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liên Hệ – Vietnam Airlines | Hãng Hàng Không Quốc Gia Việt Nam</title>
+<meta name="description" content="Liên hệ với VietSky Airlines qua hotline, email hoặc văn phòng gần bạn nhất.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+.contact-form-card { background:white; border-radius:var(--radius-xl); padding:36px; box-shadow:var(--shadow-lg); }
+.contact-info { display:flex; flex-direction:column; gap:20px; }
+.contact-info-item { background:white; border-radius:var(--radius-lg); padding:24px; display:flex; align-items:flex-start; gap:16px; box-shadow:var(--shadow-md); border:1px solid var(--clr-border); transition:var(--transition); }
+.contact-info-item:hover { transform:translateY(-3px); box-shadow:var(--shadow-xl); }
+.contact-info-icon { width:48px; height:48px; border-radius:var(--radius-md); background:rgba(200,18,42,0.08); display:flex; align-items:center; justify-content:center; font-size:1.2rem; color:var(--clr-primary); flex-shrink:0; }
+.contact-info-body h4 { font-size:0.9rem; font-weight:700; margin-bottom:4px; }
+.contact-info-body p  { font-size:0.85rem; color:var(--clr-text-2); }
+.contact-info-body a  { color:var(--clr-primary); font-weight:600; }
+.form-grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.office-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.office-card { background:white; border-radius:var(--radius-lg); padding:24px; box-shadow:var(--shadow-md); border:1px solid var(--clr-border); }
+.office-card h4 { font-size:1rem; font-weight:700; margin-bottom:12px; color:var(--clr-primary); }
+.office-detail { display:flex; align-items:center; gap:8px; font-size:0.83rem; color:var(--clr-text-2); margin-bottom:6px; }
+.office-detail i { color:var(--clr-primary); width:14px; }
+@media(max-width:1024px){ .office-grid{grid-template-columns:1fr 1fr} }
+@media(max-width:768px) { .contact-grid{grid-template-columns:1fr} .form-grid-2{grid-template-columns:1fr} .office-grid{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<header id="main-header" class="solid">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon"></div>
+      <div class="logo-text"><span class="logo-name">Vietnam Airlines</span><span class="logo-tagline">Hãng Hàng Không Quốc Gia Việt Nam</span></div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html"    class="nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+      <a href="booking.html"  class="nav-link"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+      <a href="services.html" class="nav-link"><i class="fa-solid fa-star"></i> Dịch Vụ</a>
+      <a href="about.html"    class="nav-link"><i class="fa-solid fa-building"></i> Giới Thiệu</a>
+      <a href="contact.html"  class="nav-link active"><i class="fa-solid fa-envelope"></i> Liên Hệ</a>
+    </nav>
+    <div class="header-actions">
+      <a href="orders.html" class="btn btn-ghost btn-sm"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+      <a href="booking.html" class="btn btn-primary btn-sm"><i class="fa-solid fa-ticket"></i> Đặt Vé</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div id="mobile-menu" class="mobile-menu">
+  <a href="index.html"    class="nav-link mobile-nav-link"><i class="fa-solid fa-house"></i> Trang Chủ</a>
+  <a href="booking.html"  class="nav-link mobile-nav-link"><i class="fa-solid fa-plane-departure"></i> Đặt Vé</a>
+  <a href="contact.html"  class="nav-link mobile-nav-link active"><i class="fa-solid fa-envelope"></i> Liên Hệ</a>
+  <a href="orders.html"   class="nav-link mobile-nav-link"><i class="fa-solid fa-list-check"></i> Đơn Hàng</a>
+</div>
+
+<div class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="index.html">Trang Chủ</a>
+      <span><i class="fa-solid fa-chevron-right" style="font-size:0.7rem"></i></span>
+      <span class="current">Liên Hệ</span>
+    </nav>
+    <h1><i class="fa-solid fa-headset"></i> Liên Hệ & Hỗ Trợ</h1>
+    <p>Đội ngũ chăm sóc khách hàng sẵn sàng hỗ trợ bạn 24/7</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Form -->
+      <div class="contact-form-card" data-anim="fade-left">
+        <h2 style="font-family:var(--font-display);font-size:1.6rem;font-weight:700;margin-bottom:6px">Gửi Tin Nhắn</h2>
+        <p style="color:var(--clr-text-2);font-size:0.9rem;margin-bottom:24px">Chúng tôi sẽ phản hồi trong vòng 24 giờ làm việc.</p>
+        <form id="contact-form" onsubmit="handleContactSubmit(event)">
+          <div class="form-grid-2" style="margin-bottom:16px">
+            <div class="form-group">
+              <label class="form-label">Họ Và Tên *</label>
+              <input type="text" class="form-input" id="ct-name" placeholder="Nguyễn Văn A" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Số Điện Thoại *</label>
+              <input type="tel" class="form-input" id="ct-phone" placeholder="0901234567" required>
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:16px">
+            <label class="form-label">Email *</label>
+            <input type="email" class="form-input" id="ct-email" placeholder="email@example.com" required>
+          </div>
+          <div class="form-group" style="margin-bottom:16px">
+            <label class="form-label">Chủ Đề</label>
+            <select class="form-select" id="ct-topic">
+              <option value="">-- Chọn chủ đề --</option>
+              <option>Đặt vé máy bay</option>
+              <option>Hủy / Đổi vé</option>
+              <option>Hành lý</option>
+              <option>Chương trình tích dặm</option>
+              <option>Khiếu nại dịch vụ</option>
+              <option>Khác</option>
+            </select>
+          </div>
+          <div class="form-group" style="margin-bottom:24px">
+            <label class="form-label">Nội Dung *</label>
+            <textarea class="form-textarea" id="ct-message" rows="5" placeholder="Nhập nội dung cần hỗ trợ..." required style="resize:vertical"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%">
+            <i class="fa-solid fa-paper-plane"></i> Gửi Tin Nhắn
+          </button>
+        </form>
+      </div>
+
+      <!-- Info -->
+      <div class="contact-info" data-anim="fade-right">
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="contact-info-body">
+            <h4>Hotline Hỗ Trợ</h4>
+            <p>Liên hệ ngay để được hỗ trợ tức thì</p>
+            <a href="tel:19001100">1900 1100</a> – Trong nước<br>
+            <a href="tel:+842838383838">+84 28 3838 3838</a> – Quốc tế
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="contact-info-body">
+            <h4>Email Hỗ Trợ</h4>
+            <p>Phản hồi trong 24 giờ làm việc</p>
+            <a href="mailto:support@vietsky.vn">support@vietsky.vn</a><br>
+            <a href="mailto:booking@vietsky.vn">booking@vietsky.vn</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+          <div class="contact-info-body">
+            <h4>Giờ Làm Việc</h4>
+            <p>Tổng đài hoạt động 24/7, 365 ngày/năm</p>
+            <p style="margin-top:4px">Văn phòng: Thứ 2 – Thứ 7<br>08:00 – 17:30</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fa-brands fa-facebook-messenger"></i></div>
+          <div class="contact-info-body">
+            <h4>Mạng Xã Hội</h4>
+            <p>Chat trực tiếp qua Facebook hoặc Zalo</p>
+            <a href="#">Facebook VietSky</a> &nbsp;|&nbsp;
+            <a href="#">Zalo OA</a>
+          </div>
+        </div>
+        <!-- Map embed placeholder -->
+        <div style="border-radius:var(--radius-lg);overflow:hidden;height:200px;background:var(--clr-bg);display:flex;align-items:center;justify-content:center;border:2px dashed var(--clr-border)">
+          <div style="text-align:center;color:var(--clr-text-3)">
+            <i class="fa-solid fa-map-location-dot" style="font-size:2rem;margin-bottom:8px;display:block"></i>
+            <p style="font-size:0.85rem">200 Trần Hưng Đạo, Phường 11<br>Quận 5, TP. Hồ Chí Minh</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Offices -->
+<section class="section section-gray">
+  <div class="container">
+    <div class="section-header text-center" data-anim>
+      <span class="label-tag"><i class="fa-solid fa-location-dot"></i> Văn Phòng</span>
+      <h2>Hệ Thống Văn Phòng</h2>
+    </div>
+    <div class="office-grid">
+      <div class="office-card" data-anim data-anim-delay="1">
+        <h4>🏙️ Hồ Chí Minh (Trụ Sở)</h4>
+        <div class="office-detail"><i class="fa-solid fa-location-dot"></i> 200 Trần Hưng Đạo, Q5</div>
+        <div class="office-detail"><i class="fa-solid fa-phone"></i> (028) 3838 3838</div>
+        <div class="office-detail"><i class="fa-solid fa-clock"></i> T2-T7: 08:00–17:30</div>
+      </div>
+      <div class="office-card" data-anim data-anim-delay="2">
+        <h4>🏛️ Hà Nội</h4>
+        <div class="office-detail"><i class="fa-solid fa-location-dot"></i> 25 Lý Thường Kiệt, Hoàn Kiếm</div>
+        <div class="office-detail"><i class="fa-solid fa-phone"></i> (024) 3826 6666</div>
+        <div class="office-detail"><i class="fa-solid fa-clock"></i> T2-T7: 08:00–17:30</div>
+      </div>
+      <div class="office-card" data-anim data-anim-delay="3">
+        <h4>🌊 Đà Nẵng</h4>
+        <div class="office-detail"><i class="fa-solid fa-location-dot"></i> 35 Trần Phú, Hải Châu</div>
+        <div class="office-detail"><i class="fa-solid fa-phone"></i> (0236) 3839 111</div>
+        <div class="office-detail"><i class="fa-solid fa-clock"></i> T2-T7: 08:00–17:00</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center" data-anim>
+      <span class="label-tag"><i class="fa-solid fa-circle-question"></i> Câu Hỏi Thường Gặp</span>
+      <h2>FAQ</h2>
+    </div>
+    <div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:12px" data-anim>
+      <details style="background:white;border-radius:var(--radius-lg);border:1px solid var(--clr-border);overflow:hidden">
+        <summary style="padding:18px 24px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center">Tôi có thể hủy vé sau khi đặt không? <i class="fa-solid fa-chevron-down"></i></summary>
+        <p style="padding:0 24px 18px;color:var(--clr-text-2);font-size:0.9rem;line-height:1.7">Có, bạn có thể hủy vé trước 24 giờ khởi hành. Phí hủy phụ thuộc vào hạng vé và thời điểm hủy. Vé hạng Thương Gia và Phổ Thông Đặc Biệt có chính sách hoàn tiền linh hoạt hơn.</p>
+      </details>
+      <details style="background:white;border-radius:var(--radius-lg);border:1px solid var(--clr-border);overflow:hidden">
+        <summary style="padding:18px 24px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center">Hành lý ký gửi được phép bao nhiêu kg? <i class="fa-solid fa-chevron-down"></i></summary>
+        <p style="padding:0 24px 18px;color:var(--clr-text-2);font-size:0.9rem;line-height:1.7">Phổ Thông: 23kg | Phổ Thông Đặc Biệt: 30kg | Thương Gia: 40kg. Hành lý xách tay: tối đa 12kg (1 kiện) cho tất cả các hạng.</p>
+      </details>
+      <details style="background:white;border-radius:var(--radius-lg);border:1px solid var(--clr-border);overflow:hidden">
+        <summary style="padding:18px 24px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center">Check-in online từ bao giờ? <i class="fa-solid fa-chevron-down"></i></summary>
+        <p style="padding:0 24px 18px;color:var(--clr-text-2);font-size:0.9rem;line-height:1.7">Bạn có thể check-in online từ 24 giờ đến 1 giờ trước giờ khởi hành qua website hoặc ứng dụng di động VietSky Airlines.</p>
+      </details>
+      <details style="background:white;border-radius:var(--radius-lg);border:1px solid var(--clr-border);overflow:hidden">
+        <summary style="padding:18px 24px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center">Trẻ em dưới 2 tuổi có cần mua vé không? <i class="fa-solid fa-chevron-down"></i></summary>
+        <p style="padding:0 24px 18px;color:var(--clr-text-2);font-size:0.9rem;line-height:1.7">Trẻ dưới 2 tuổi (infant) ngồi cùng người lớn chỉ cần mua vé với giá ưu đãi 10% giá vé người lớn. Trẻ từ 2-11 tuổi (children) mua vé với giá 75% giá người lớn.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer id="main-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p>© 2026 VietSky Airlines. Tất cả quyền được bảo lưu.</p>
+      <div style="display:flex;gap:16px">
+        <a href="index.html">Trang Chủ</a>
+        <a href="booking.html">Đặt Vé</a>
+        <a href="orders.html">Đơn Hàng</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast-container"></div>
+<button id="scroll-top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="js/main.js"></script>
+<script src="js/brand.js"></script>
+<script>
+function handleContactSubmit(e) {
+  e.preventDefault();
+  const name = document.getElementById('ct-name').value;
+  showToast('Gửi thành công!', `Cảm ơn ${name}! Chúng tôi sẽ phản hồi sớm nhất.`, 'success');
+  e.target.reset();
+}
+</script>
+</body>
+</html>
